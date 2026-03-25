@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "183954475937",
+    "firebase_url": "https://eia-store-default-rtdb.firebaseio.com",
+    "project_id": "eia-store",
+    "storage_bucket": "eia-store.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:183954475937:android:b0d95652d6201a5bb219e0",
+        "android_client_info": {
+          "package_name": "eia.academy.eiacare"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "183954475937-3deavtalugl31idsphpileu6dlubv5nj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "eia.academy.eiacare",
+            "certificate_hash": "1b65da3510951d150372f9964f9a6dfb22e486e9"
+          }
+        },
+        {
+          "client_id": "183954475937-49lr0o90p3b0gsm8ja7hpsopg4jq19q4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABFbxr2U64cxcvDxpgA3MhzATBNs2_Md4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "183954475937-49lr0o90p3b0gsm8ja7hpsopg4jq19q4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

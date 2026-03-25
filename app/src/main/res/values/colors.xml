@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="light_blue_start">#4facfe</color>
+    <color name="light_blue_end">#00f2fe</color>
+    <color name="deep_blue_start">#0a6ebd</color>
+    <color name="deep_blue_end">#0f4c81</color>
+    <color name="soft_gold">#FFD966</color>
+    <color name="soft_gold_dark">#F4B942</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="dark_gray">#757575</color>
+
+    <color name="background">#F5F5F5</color>
+    <color name="primary">#2E7D32</color>
+    <color name="tab_inactive">#757575</color>
+
+</resources>

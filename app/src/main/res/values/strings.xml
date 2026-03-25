@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">EIA Care</string>
+    <string name="donation_methods">طرق التبرع</string>
+    <string name="vodafone_cash">فودافون كاش</string>
+    <string name="etisalat_cash">اتصالات كاش</string>
+    <string name="orange_cash">أورنج كاش</string>
+    <string name="bank_account">حساب بنكي</string>
+    <string name="not_provided">غير متوفر</string>
+    <string name="no_donation_methods">لا توجد طرق تبرع مضافة</string>
+    <string name="copy">نسخ</string>
+    <string name="copied">تم نسخ %s</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="default_web_client_id">"183954475937-49lr0o90p3b0gsm8ja7hpsopg4jq19q4.apps.googleusercontent.com"</string>
+</resources>
